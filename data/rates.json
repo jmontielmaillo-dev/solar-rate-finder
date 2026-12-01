@@ -1,6 +1,6 @@
 {
   "source": "https://www.simuladorfacturaluz.es/tarifas-de-luz/",
-  "fetchedAt": "2026-11-30T17:04:45.254Z",
+  "fetchedAt": "2026-12-01T23:58:54.440Z",
   "notes": "Prices without taxes. Power in €/kW/day, energy and surplus in €/kWh, monthly fee in €/month, social bond financing in €/day.",
   "rates": [
     {
@@ -472,7 +472,7 @@
       "provider": "Total Energies",
       "plan": "Aire Siempre (CAE<4 MWh)",
       "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
-      "updated": "Vie 16 Oct 2026",
+      "updated": "Mar 1 Dic 2026",
       "accessTariff": "2.0A",
       "periods": 1,
       "schedule": "Horario estándar 2.0A",
@@ -491,9 +491,9 @@
         "p2": 0.094493
       },
       "energy": {
-        "e1": 0.1199,
-        "e2": 0.1199,
-        "e3": 0.1199
+        "e1": 0.1599,
+        "e2": 0.1599,
+        "e3": 0.1599
       },
       "emc": null,
       "monthlyFee": null,
@@ -511,7 +511,7 @@
       "provider": "Total Energies",
       "plan": "Aire Ahorro (CAE<4 MWh)",
       "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro",
-      "updated": "Vie 16 Oct 2026",
+      "updated": "Mar 1 Dic 2026",
       "accessTariff": "2.0TD",
       "periods": 3,
       "schedule": "Horario estándar 2.0TD",
@@ -530,9 +530,9 @@
         "p2": 0.094493
       },
       "energy": {
-        "e1": 0.183572,
-        "e2": 0.11393,
-        "e3": 0.086176
+        "e1": 0.223572,
+        "e2": 0.15393,
+        "e3": 0.126176
       },
       "emc": null,
       "monthlyFee": null,
@@ -970,47 +970,6 @@
       },
       "virtualBattery": {
         "text": "Sí, después de impuestos, aplicable mes siguiente",
-        "beforeTax": false,
-        "appliesTo": "Total factura"
-      }
-    },
-    {
-      "id": "lidera-energia-bateria-virtual-2-0td-indexado",
-      "provider": "Lidera Energía",
-      "plan": "Batería virtual",
-      "url": "https://www.lideraenergia.com/bateria-virtual-a/",
-      "updated": "Dom 2 Oct 2022",
-      "accessTariff": "2.0TD (Indexado)",
-      "periods": 3,
-      "schedule": "Horario estándar 2.0TD",
-      "maxKw": 15,
-      "cae": null,
-      "tags": [
-        "IDX",
-        "FV*",
-        "BV",
-        "CM"
-      ],
-      "fvOnly": true,
-      "indexed": true,
-      "comparable": false,
-      "notComparableReason": "Indexed price (PVPC/OMIE), varies hour by hour",
-      "power": {
-        "p1": 0.075903,
-        "p2": 0.001987
-      },
-      "energy": null,
-      "emc": null,
-      "monthlyFee": 9.95,
-      "socialBond": 0.024688,
-      "surplus": {
-        "price": null,
-        "priceText": "OMIE",
-        "compensates": "Potencia + consumo + f. Bono Social + cuota mensual",
-        "includesPower": true
-      },
-      "virtualBattery": {
-        "text": "Sí, después de impuestos",
         "beforeTax": false,
         "appliesTo": "Total factura"
       }
