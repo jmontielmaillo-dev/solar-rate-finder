@@ -1,6 +1,6 @@
 {
   "source": "https://www.simuladorfacturaluz.es/tarifas-de-luz/",
-  "fetchedAt": "2026-12-03T05:13:02.238Z",
+  "fetchedAt": "2026-12-04T06:04:23.515Z",
   "notes": "Prices without taxes. Power in €/kW/day, energy and surplus in €/kWh, monthly fee in €/month, social bond financing in €/day.",
   "rates": [
     {
@@ -860,7 +860,7 @@
       "provider": "Imagina Energía",
       "plan": "Tarifa Sin Horas",
       "url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
-      "updated": "Mié 21 Oct 2026",
+      "updated": "Jue 3 Dic 2026",
       "accessTariff": "2.0A",
       "periods": 1,
       "schedule": "Horario estándar 2.0A",
@@ -874,13 +874,13 @@
       "comparable": true,
       "notComparableReason": null,
       "power": {
-        "p1": 0.136,
+        "p1": 0.142,
         "p2": 0.086
       },
       "energy": {
-        "e1": 0.119,
-        "e2": 0.119,
-        "e3": 0.119
+        "e1": 0.129,
+        "e2": 0.129,
+        "e3": 0.129
       },
       "emc": null,
       "monthlyFee": null,
@@ -898,7 +898,7 @@
       "provider": "Imagina Energía",
       "plan": "Tarifa noche y findes",
       "url": "https://imaginaenergia.com/tarifa-luz-noche-y-findes/",
-      "updated": "Mié 21 Oct 2026",
+      "updated": "Jue 3 Dic 2026",
       "accessTariff": "2.0TD",
       "periods": 3,
       "schedule": "Horario estándar 2.0TD",
@@ -912,13 +912,13 @@
       "comparable": true,
       "notComparableReason": null,
       "power": {
-        "p1": 0.121,
+        "p1": 0.127,
         "p2": 0.078
       },
       "energy": {
-        "e1": 0.184,
-        "e2": 0.124,
-        "e3": 0.099
+        "e1": 0.195,
+        "e2": 0.135,
+        "e3": 0.11
       },
       "emc": null,
       "monthlyFee": null,
@@ -936,7 +936,7 @@
       "provider": "Imagina Energía",
       "plan": "Plan Solar",
       "url": "https://imaginaenergia.com/tarifa-luz-solar/",
-      "updated": "Mié 21 Oct 2026",
+      "updated": "Jue 3 Dic 2026",
       "accessTariff": "2.0A",
       "periods": 1,
       "schedule": "Horario estándar 2.0A",
@@ -951,13 +951,13 @@
       "comparable": true,
       "notComparableReason": null,
       "power": {
-        "p1": 0.136,
+        "p1": 0.142,
         "p2": 0.086
       },
       "energy": {
-        "e1": 0.119,
-        "e2": 0.119,
-        "e3": 0.119
+        "e1": 0.129,
+        "e2": 0.129,
+        "e3": 0.129
       },
       "emc": null,
       "monthlyFee": null,
@@ -979,7 +979,7 @@
       "provider": "Lumio",
       "plan": "Lumio",
       "url": "https://www.lumio.solar/tarifas-de-luz/",
-      "updated": "Mié 4 Mar 2026",
+      "updated": "Jue 3 Dic 2026",
       "accessTariff": "2.0TD (Indexado)",
       "periods": 3,
       "schedule": "Horario estándar 2.0TD",
@@ -987,11 +987,10 @@
       "cae": null,
       "tags": [
         "IDX",
-        "FV*",
-        "BV",
-        "CM"
+        "FV",
+        "BV"
       ],
-      "fvOnly": true,
+      "fvOnly": false,
       "indexed": true,
       "comparable": false,
       "notComparableReason": "Indexed price (PVPC/OMIE), varies hour by hour",
@@ -1001,13 +1000,13 @@
       },
       "energy": null,
       "emc": 0.018,
-      "monthlyFee": 2.99,
+      "monthlyFee": null,
       "socialBond": 0.024688,
       "surplus": {
         "price": null,
-        "priceText": "OMIE 90%",
-        "compensates": "Potencia + consumo",
-        "includesPower": true
+        "priceText": "OMIE+90",
+        "compensates": "Consumo",
+        "includesPower": false
       },
       "virtualBattery": {
         "text": "Sí, después de impuestos",
